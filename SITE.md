@@ -76,9 +76,8 @@ Exact wording lives in the HTML. `brand/copy/<page>.md` is generated from it by 
 | `home-hero` | | Eyebrow, headline "Practical AI, built with your team." (h1, "your team" in Green), lede, booking button with "Free. No obligation." under it (`hero-primary`), "See the services", partner link ("Network, association or funder? See partner options."), portrait card linking to About ("Former executive director, School Lunch Association. Tripled revenue, 34 school locations, 80+ staff.") |
 | `home-starters` | 01 | "Three ways to start" in the Mist band: three white cards (`ladder ladder--cards ladder--three`, `starter-card`) with pill, one line (no numbers since 2026-12-23: they are choices, not steps), link, Green price and labelled second price; booking button; hidden comment slot for a future client quote (show nothing until Ken supplies an approved one); Partnership line ("starts at about two days a month"); CAD and taxes note |
 | `home-situation` | 02 | Staff already use AI without shared guidelines (one short paragraph); Imagine Canada statistic as a large Green "10%" (`stat`; "Only" / "10%" / rest of the sentence in that order for screen readers), source link under it |
-| `home-example` | 03 | "What an AI workflow can look like": made-up sample (`sample`), staff notes beside the draft funder update and the staff check. Must stay labelled as made up; every fact in the draft must be in the notes |
-| `home-ladder` | 04 | "How we work together": three steps (`flow flow--three`): free conversation, a starter, ongoing support |
-| `home-principles` | 05 | Responsible, practical, measured (one sentence each), then one line linking to Draftera Foundations |
+| `home-ladder` | 03 | "How we work together": three steps (`flow flow--three`): free conversation, a starter, ongoing support |
+| `home-principles` | 04 | Responsible, practical, measured (one sentence each), then one line linking to Draftera Foundations |
 | `cta-band` | | Shared CTA |
 
 ### Draftera Foundations (the framework): `foundations.html`
