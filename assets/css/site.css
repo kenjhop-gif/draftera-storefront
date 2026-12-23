@@ -96,12 +96,12 @@ h3 { font-size: var(--text-h3); font-weight: var(--weight-semibold); letter-spac
 
 /* ============ Hero ============ */
 .eyebrow {
-  display: flex; align-items: center; gap: 10px;
+  display: flex; align-items: flex-start; gap: 10px;
   font-size: var(--text-label); font-weight: var(--weight-semibold);
   letter-spacing: var(--tracking-label); text-transform: uppercase;
   color: var(--text-muted); margin-bottom: var(--space-6);
 }
-.eyebrow::before { content: ""; width: 10px; height: 10px; border-radius: 3px; background: var(--accent); }
+.eyebrow::before { content: ""; flex: none; margin-top: 0.42em; width: 10px; height: 10px; border-radius: 3px; background: var(--accent); }
 .lede { font-size: var(--text-lede); color: var(--text-muted); max-width: 30em; line-height: 1.5; }
 .hero { padding: clamp(40px, 6vw, 88px) 0 clamp(28px, 3vw, 40px); }
 
@@ -370,8 +370,8 @@ a.fw-link:hover .fw-card h4 { text-decoration: underline; text-underline-offset:
   .fw-groups { grid-template-columns: 1fr; }
   /* Nav moves to its own row under the wordmark and button (no menu script needed) */
   .nav { flex-wrap: wrap; row-gap: 0; padding-top: 14px; }
-  .nav nav { order: 3; width: 100%; gap: var(--space-2) var(--space-5); flex-wrap: wrap; padding: 10px 0 14px; }
-  .nav nav a { font-size: 15px; }
+  .nav nav { order: 3; width: 100%; gap: var(--space-2) var(--space-5); flex-wrap: wrap; padding: 0 0 4px; }
+  .nav nav a { font-size: 15px; padding: 10px 0; } /* 44px tap height */
   .split, .block .split, .price-grid, .price-grid--even, .hero-grid, .weeks, .foot-grid { grid-template-columns: 1fr; }
   .portrait-about { max-width: 320px; }
   .flow { grid-template-columns: 1fr 1fr; }
@@ -389,7 +389,10 @@ a.fw-link:hover .fw-card h4 { text-decoration: underline; text-underline-offset:
 @media (max-width: 480px) {
   body { font-size: 17px; }
   .btn-lg { width: 100%; }
-  .nav .btn-sm { padding: 9px 12px; font-size: 14px; }
+  .nav .btn-sm { padding: 11px 12px; font-size: 14px; }
+  /* Four links on one row from 350px up; they wrap below that */
+  .nav nav { gap: 0 var(--space-2); justify-content: space-between; }
+  .nav nav a { font-size: 14px; letter-spacing: -0.01em; padding: 11px 0; }
   .proof { gap: var(--space-5); }
   .proof dd { font-size: 32px; }
 }
@@ -423,6 +426,9 @@ a.fw-link:hover .fw-card h4 { text-decoration: underline; text-underline-offset:
 /* Audience pill: Mist background, Green text (7.79:1) */
 .pill { display: inline-block; align-self: flex-start; margin: 0; padding: 4px 10px; border-radius: var(--radius-sm);
   background: var(--surface-accent-soft); color: var(--accent); font-size: 13px; font-weight: var(--weight-semibold); letter-spacing: 0.01em; line-height: 1.4; }
+
+/* Inside a card, keep the pill's own colour and size (.rung p would override them) */
+.rung .pill { color: var(--accent); font-size: 13px; line-height: 1.4; }
 
 /* Prices and step numbers in Green, prices larger than card body text */
 .rung-n { color: var(--accent); }

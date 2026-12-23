@@ -36,3 +36,27 @@ a.hero-who:hover b { color: var(--accent); text-decoration: underline; text-unde
 .ladder--three .rung .pill { margin-top: -2px; }
 .starter-book { margin-top: var(--space-6); }
 @media (max-width: 480px) { .hero-buttons, .hero-primary { width: 100%; align-items: stretch; } }
+
+/* Design audit (2026-12-23): 10% figure, sample workflow output, starter prices on one line */
+.stat { margin: var(--space-6) 0 0; padding-top: var(--space-5); border-top: var(--rule-heavy); display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: var(--space-6); align-items: end; }
+.stat-only { grid-column: 1 / -1; font-size: var(--text-statement); font-weight: var(--weight-medium); letter-spacing: -0.025em; line-height: 1.2; }
+.stat-n { font-size: var(--text-numeral); font-weight: var(--weight-medium); letter-spacing: -0.06em; line-height: 0.95; color: var(--accent); }
+.stat-text { font-size: var(--text-statement); font-weight: var(--weight-medium); letter-spacing: -0.025em; line-height: 1.2; padding-bottom: var(--space-2); }
+.stat-source { margin: var(--space-3) 0 0; }
+
+.sample { display: grid; grid-template-columns: 5fr 7fr; gap: var(--space-4); align-items: stretch; }
+.sample h3 { font-size: 16px; letter-spacing: 0; color: var(--accent); margin-bottom: var(--space-3); }
+.sample-notes, .sample-draft { border-radius: var(--radius-card); padding: clamp(20px, 2.6vw, 32px); }
+.sample-notes { background: var(--surface); }
+.sample-notes ul { list-style: none; padding: 0; }
+.sample-notes li { padding: var(--space-2) 0; border-top: 1px solid var(--rule-soft-color); }
+.sample-notes li:first-child { border-top: 0; padding-top: 0; }
+.sample-draft { background: var(--surface-raised); border: var(--rule-hair); }
+.sample-draft p { margin: 0; }
+.sample-check { margin-top: var(--space-5); padding-top: var(--space-4); border-top: 1px solid var(--accent); }
+.sample-more { margin: var(--space-5) 0 0; }
+@media (max-width: 900px) { .sample { grid-template-columns: 1fr; } }
+
+/* Reserve the second-price line on every card so the dividers and prices line up */
+@media (min-width: 1001px) { .ladder--three .rung .price { min-height: calc(13px + 1.6em + 4px + 24px); } }
+@media (max-width: 600px) { .stat { grid-template-columns: 1fr; } .stat-text { padding: var(--space-3) 0 0; } }
